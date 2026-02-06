@@ -294,8 +294,9 @@ async def cmd_start(message: Message):
     # Красивое приветствие
     text = (
         f"👋 Привет, <b>{message.from_user.first_name}</b>!\n\n"
-        "💎 <b>StarsForQuestion</b> — это место, где твоя активность превращается в Звезды.\n\n"
-        "🎯 Выполняй задания, крути удачу и забирай подарки!"
+        "💎 <b>UsexStars</b> — это место, где твоя активность превращается в Звезды.\n\n"
+        "🎯 Выполняй задания, крути удачу и забирай подарки!\n\n"
+        "⚒️ Создал бота: @Nft_top3, админ бота: @Ktovok"
     )
     await message.answer(text, reply_markup=get_main_kb(uid))
 
